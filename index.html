@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Trivia Battle game
+        </title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="input_check">
+            <h2>Trivia Battle Game</h2>
+          Player 1 Name:  <input type="text" id="player1" placeholder="First player Name">
+          Player 2 Name:  <input type="text" id="player2" placeholder="second player Name">
+            <button type="submit" id="inputBtn">Play</button>
+
+        </div>
+
+        <div class="category_section hide">           
+            <h2>Select Category</h2>
+            <p>for</p>
+            <h1 id="categoryRound">Round:01</h1>
+
+           
+ 
+            <div class="categories" id="categoriesID">
+                
+            </div>
+            <div class="action-buttons">
+                <button id="backBtn">Back</button>
+                <button id="startgame" disabled>Play</button>
+           </div>
+
+        </div>
+
+
+        <div class="gameplay_section hide">
+
+  <!-- Player / Round / Score Info -->
+  <div class="info_box">
+    <h2 id="roundInfo"></h2>
+    <p id="categoryInfo"></p>
+    <p id="turnInfo"></p>
+    <p id="scoreInfo"></p>
+    <p id="levelInfo"></p>
+
+  </div>
+
+  <!-- Question + Options -->
+  <div class="question_box">
+    <h3 id="questionText"></h3>
+    <div class="options" id="optionsBox"></div>
+  </div>
+
+  <button id="nextQuestionBtn" disabled>Next</button>
+</div>
+
+<div class="round_summary hide">
+
+  <h2>Round Summary</h2>
+
+  <div class="summary_box">
+    <p id="summaryP1"></p>
+    <p id="summaryP2"></p>
+  </div>
+
+  <div class="action-buttons">
+    <button id="nextRoundBtn">Next Round</button>
+    <button id="endGameBtn">End Game</button>
+  </div>
+
+</div>
+
+<div class="final_result hide">
+  <h2>Final Result</h2>
+
+  <p id="finalP1"></p>
+  <p id="finalP2"></p>
+
+  <h3 id="winnerText"></h3>
+
+  <button id="restartGameBtn">Restart Game</button>
+</div>
+            
+
+
+    
+        <script src="script.js"></script>
+    </body>
+</html>

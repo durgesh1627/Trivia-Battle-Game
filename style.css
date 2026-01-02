@@ -1,0 +1,247 @@
+/*I am creating hide and show class for direct use*/
+
+.hide{
+    display:none !important;
+}
+.show{
+    display: flex;
+    flex-direction: column; 
+    gap: 8px; 
+   width: 100%;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  background-color: #9ad4d6;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-family: Arial, sans-serif;
+}
+
+.input_check {
+  width: 320px;
+  padding: 20px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  background: #e0f2fe;
+  border-radius: 8px;
+}
+
+.input_check h1 {
+  text-align: center;
+  margin-bottom: 10px;
+  color: #0f172a;
+}
+
+.input_check label {
+  font-size: 14px;
+  color: #334155;
+}
+
+.input_check input {
+  padding: 8px;
+  font-size: 14px;
+}
+
+.input_check button {
+  margin-top: 10px;
+  padding: 10px;
+
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+.categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 15px;
+  width: 100%;
+}
+
+.card {
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  text-align: center;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.card.active {
+  background: #2563eb;
+  color: white;
+}
+.category_section{
+    width: 80%;
+    max-width: 900px;
+}
+
+.action-buttons {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+.category_section{
+  text-align: center;
+}
+.category_section p {
+  margin: 2px 0;
+  font-size: 14px;
+}
+.category_section h2 {
+  margin: 4px 0;
+}
+.categories {
+  margin-top: 5px;
+}
+
+.category_section h1 {
+  margin: 6px 0 10px 0;
+}
+.categories {
+  margin-top: 5px;
+}
+
+.gameplay_section {
+  width: 80%;
+  max-width: 900px;
+  background: #e0f2fe;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.info_box {
+  background: #f1f5f9;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+.question_box {
+  margin-bottom: 15px;
+}
+
+.options {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.option {
+  padding: 10px;
+  background: white;
+  border-radius: 6px;
+  cursor: pointer;
+  border: 1px solid #ccc;
+  text-align: center;
+}/* User clicked correct */
+.option.correct {
+  background: #16a34a;
+  color: white;
+  border: 2px solid #065f46;
+}
+
+/* User clicked wrong */
+.option.wrong {
+  background: #dc2626;
+  color: white;
+  border: 2px solid #7f1d1d;
+}
+
+/* Correct answer when user was wrong */
+.option.correct-light {
+  background: #bbf7d0;
+  color: #065f46;
+  border: 2px dashed #22c55e;
+  font-weight: bold;
+}
+
+.round_summary {
+  width: 60%;
+  max-width: 500px;
+  background: #e0f2fe;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.summary_box {
+  margin: 15px 0;
+  font-size: 16px;
+  font-weight: bold;
+}
+/* Used category (already played) */
+.card.used {
+  background: #e5e7eb;        /* light gray */
+  color: #6b7280;             /* muted text */
+  border: 2px dashed #9ca3af;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+/* Active (currently selected category) */
+.card.active {
+  background: #2563eb;
+  color: white;
+}
+
+
+.final_result {
+  width: 360px;
+  padding: 25px;
+
+  background: #f8fafc;
+  border-radius: 10px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.final_result h2 {
+  margin-bottom: 10px;
+  color: #0f172a;
+}
+
+.final_result p {
+  font-size: 16px;
+  font-weight: 500;
+  color: #334155;
+}
+
+.final_result h3 {
+  margin-top: 10px;
+  font-size: 18px;
+  color: #2563eb;
+}
+
+/* Restart button */
+#restartGameBtn {
+  margin-top: 15px;
+  padding: 10px 20px;
+
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+
+  font-size: 14px;
+  cursor: pointer;
+}
+
+#restartGameBtn:hover {
+  background-color: #1e40af;
+}
